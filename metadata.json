@@ -1,0 +1,5 @@
+{
+  "name": "AI Certificate Tracker",
+  "description": "Upload PDF certificates to automatically generate an Excel tracking sheet for employee training completion. This app uses AI to read employee and certificate names from each PDF.",
+  "requestFramePermissions": []
+}
